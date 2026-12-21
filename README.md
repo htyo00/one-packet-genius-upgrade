@@ -6,8 +6,8 @@
 
 Entry for the make.fun bounty
 [One Packet, One Genius Upgrade](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040):
-one sentence (171 characters) naming the single best upgrade for a packet of
-instant noodles — a spoonful of chili crisp.
+one sentence (148 characters) naming the single best upgrade for a packet of
+instant noodles — a heaped spoon of peanut butter whisked into the broth.
 
 ## Run
 
