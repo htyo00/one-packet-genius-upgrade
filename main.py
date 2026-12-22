@@ -4,6 +4,8 @@ import os
 
 ENTRY = "Squeeze half a lime over the steaming bowl and shower it with crushed roasted peanuts, so every salty, springy bite snaps bright, sour and crunchy."
 
+assert len(ENTRY) == 147
+
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(ENTRY)
