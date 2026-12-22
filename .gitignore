@@ -1,4 +1,2 @@
-output/
-out/
-out2/
 __pycache__/
+*.pyc
